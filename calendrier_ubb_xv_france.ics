@@ -2,31 +2,34 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Calendrier Rugby UBB & XV de France//FR
 BEGIN:VEVENT
-SUMMARY:[UBB] Union Bordeaux Bègles Rugby - Stormers
-DTSTART:20261213T161500
-DTEND:20261213T181500
-DESCRIPTION:Source : https://www.ubbrugby.com/equipes/equipe-premiere/cale
- ndrier-resultats.html\nDiffusion TV : non communiquée à ce jour (à conf
- irmer).
+SUMMARY:[UBB] Match UBB - J2
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+DESCRIPTION:Source : https://www.ubbrugby.com/application/uploads/calendar
+ /calendrier-a3_saison2627.pdf\nLe jour et l'horaire précis seront communi
+ qués au plus tard deux semaines avant le match.\nDiffusion TV : non commu
+ niquée à ce jour (à confirmer).
 LOCATION:Stade Chaban-Delmas
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[UBB] Union Bordeaux Bègles Rugby - Pau
-DTSTART:20261220T210500
-DTEND:20261220T230500
-DESCRIPTION:Source : https://www.ubbrugby.com/equipes/equipe-premiere/cale
- ndrier-resultats.html\nDiffusion TV : non communiquée à ce jour (à conf
- irmer).
-LOCATION:Stade Atlantique BM
+SUMMARY:[UBB] Match UBB - J12
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+DESCRIPTION:Source : https://www.ubbrugby.com/application/uploads/calendar
+ /calendrier-a3_saison2627.pdf\nLe jour et l'horaire précis seront communi
+ qués au plus tard deux semaines avant le match.\nDiffusion TV : non commu
+ niquée à ce jour (à confirmer).
+LOCATION:Stade Atlantique
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[UBB] Castres - Union Bordeaux Bègles Rugby
-DTSTART:20261227T160000
-DTEND:20261227T180000
-DESCRIPTION:Source : https://www.ubbrugby.com/equipes/equipe-premiere/cale
- ndrier-resultats.html\nDiffusion TV : non communiquée à ce jour (à conf
- irmer).
-LOCATION:Stade Pierre Fabre
+SUMMARY:[UBB] Match UBB - J13
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:Source : https://www.ubbrugby.com/application/uploads/calendar
+ /calendrier-a3_saison2627.pdf\nLe jour et l'horaire précis seront communi
+ qués au plus tard deux semaines avant le match.\nDiffusion TV : non commu
+ niquée à ce jour (à confirmer).
+LOCATION:À l'extérieur (stade à confirmer)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[UBB] Match UBB - J14
